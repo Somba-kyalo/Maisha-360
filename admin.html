@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maisha360 — Admin Control</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #f5f5f5, #e1bee7);
+    }
+    .admin-card {
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      background: rgba(255, 255, 255, 0.95);
+      padding: 30px;
+      margin: 20px 0;
+      transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+      cursor: pointer;
+    }
+    .admin-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+      background-color: #f0f8ff;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffc107;
+    }
+    header {
+      text-align: center;
+      margin: 30px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(to right, #2196f3, #9c27b0);">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="dashboard.html">Maisha360 Admin</a>
+      <ul class="navbar-nav ms-auto d-flex flex-row">
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="health.html">Health</a></li>
+        <li class="nav-item"><a class="nav-link" href="water.html">Water & Sanitation</a></li>
+        <li class="nav-item"><a class="nav-link" href="edupesa.html">Education & Jobs</a></li>
+        <li class="nav-item"><a class="nav-link" href="farmchain.html">Agriculture</a></li>
+        <li class="nav-item"><a class="nav-link" href="enviroment.html">Environment</a></li>
+        <li class="nav-item"><a class="nav-link" href="justice.html">Justice & Governance</a></li>
+        <li class="nav-item"><a class="nav-link" href="innovation.html">Innovation Hub</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="fw-bold text-primary">Admin Control Panel</h1>
+    <p class="lead">Manage all sections and content of Maisha360</p>
+  </header>
+
+  <main class="container">
+    <div class="row">
+      <div class="col-md-4" onclick="location.href='manage_health.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Health</h5>
+          <p>Add, update, or remove health-related information and programs.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_water.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Water & Sanitation</h5>
+          <p>Control water projects, sanitation info, and updates.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_education.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Education & Jobs</h5>
+          <p>Update educational programs and employment opportunities.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_agriculture.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Agriculture</h5>
+          <p>Add or modify farming resources, markets, and programs.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_environment.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Environment</h5>
+          <p>Control environment programs, reports, and sustainability initiatives.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_justice.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Justice & Governance</h5>
+          <p>Update governance info, legal resources, and public services.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_innovation.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Innovation Hub</h5>
+          <p>Oversee innovation projects, workshops, and submissions.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_about.html'">
+        <div class="admin-card text-center">
+          <h5>Manage About</h5>
+          <p>Edit Maisha360 mission, vision, and organizational information.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_contact.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Contact</h5>
+          <p>Update contact info, hotlines, and support resources.</p>
+        </div>
+      </div>
+      <div class="col-md-4" onclick="location.href='manage_feedback.html'">
+        <div class="admin-card text-center">
+          <h5>Manage Feedback</h5>
+          <p>View user feedback and respond or track suggestions.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
